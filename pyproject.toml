@@ -1,0 +1,38 @@
+[project]
+name = "agent-os"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "a2a-sdk==0.2.5",
+    "black==25.1.0",
+    "fastapi==0.115.12",
+    "google-adk==1.2.1",
+    "google-auth-oauthlib>=1.2.2",
+    "httpx==0.28.1",
+    "isort==6.0.1",
+    "litellm==1.72.0",
+    "mypy==1.16.0",
+    "pytest==8.4.0",
+    "pytest-asyncio==1.0.0",
+    "pytest-cov==6.1.1",
+    "python-dotenv==1.1.0",
+    "streamlit==1.45.1",
+    "typer[all]>=0.17.4",
+    "uvicorn[standard]==0.34.3",
+]
+
+
+[project.scripts]
+agentos = "cli:app"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# include only your actual packages (exclude credentials)
+packages = ["host_agent", "gsuite_agent", "notion_agent"]
+# include the top-level cli.py so the console script works
+py-modules = ["cli"]

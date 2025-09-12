@@ -1,0 +1,64 @@
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.history/
+*.swp
+
+# --- Python / builds ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.build/
+build/
+dist/
+.eggs/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+
+# --- Logs ---
+logs/
+!logs/.gitkeep
+
+# --- Streamlit (local state/secrets) ---
+.streamlit/
+!.streamlit/config.toml      # keep config if you add one
+!.streamlit/config.example.toml
+
+# --- Credentials & tokens (Google/Notion/etc.) ---
+.env
+.env.*
+*.env
+credentials/
+!credentials/.gitkeep
+token.json
+token.pickle
+.accounts.json
+.gauth.json
+gcp-oauth.key.json
+*service-account*.json
+*oauth*.json
+*client_secret*.json
+*credentials*.json
+
+# --- SQLite / tmp ---
+*.db
+*.sqlite
+*.sqlite3
+tmp/
+temp/
+
+# --- Node (just in case a UI sneaks in) ---
+node_modules/
